@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/pcuser/amp/2611/22/news002.html",
-      "posted_at": "2026-11-22"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/pcuser/spv/2611/22/news002_2.html",
-      "posted_at": "2026-11-22"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/453/4453335",
-      "posted_at": "2026-11-22"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2611-pixel-7-pro-still-has-display-advantage",
-      "posted_at": "2026-11-22"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/amex_gold_comparison",
-      "posted_at": "2026-11-22"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2611-jeff-bezos-sleep-productivity?page=2",
-      "posted_at": "2026-11-22"
-    },
-    {
-      "url": "https://www.4gamer.net/s/G101576.261119009",
-      "posted_at": "2026-11-22"
-    },
-    {
-      "url": "https://www.4gamer.net/games/993/G099378/20261120047",
-      "posted_at": "2026-11-22"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202611/94431",
-      "posted_at": "2026-11-22"
-    },
-    {
       "url": "https://kn.itmedia.co.jp/kn/article/2611/20/2000003331",
       "posted_at": "2026-11-23"
     },
@@ -231,6 +195,38 @@
     {
       "url": "https://www.famitsu.com/article/202611/94838",
       "posted_at": "2026-11-28"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/pcuser/subtop/archive",
+      "posted_at": "2026-11-29"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/454/4454293/4",
+      "posted_at": "2026-11-29"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/455/4455211",
+      "posted_at": "2026-11-29"
+    },
+    {
+      "url": "https://www.gizmodo.jp",
+      "posted_at": "2026-11-29"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2611-korekai-lht-fuji",
+      "posted_at": "2026-11-29"
+    },
+    {
+      "url": "https://www.lifehacker.jp/category/moneyhack",
+      "posted_at": "2026-11-29"
+    },
+    {
+      "url": "https://www.4gamer.net/games/015/G101576/20261126002",
+      "posted_at": "2026-11-29"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202611/95382",
+      "posted_at": "2026-11-29"
     }
   ]
 }
