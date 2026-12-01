@@ -1,38 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://techtarget.itmedia.co.jp/tt/article/2611/24/2000003366",
-      "posted_at": "2026-11-24"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/453/4453224/galleryimg.html?num=1",
-      "posted_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/chargespot-wifi-rental",
-      "posted_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2611-adobe-ai-creator-imagination",
-      "posted_at": "2026-11-24"
-    },
-    {
-      "url": "http://wapi.gizmodo.jp/redirect.php?rid=67170",
-      "posted_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.4gamer.net/games/421/G042182/20261120043",
-      "posted_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.4gamer.net/games/918/G091829/20261124003",
-      "posted_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202611/94415",
-      "posted_at": "2026-11-24"
-    },
-    {
       "url": "https://www.itmedia.co.jp/pcuser/articles/2611/22/news002.html",
       "posted_at": "2026-11-25"
     },
@@ -211,6 +179,42 @@
     {
       "url": "https://www.lifehacker.jp/article/2611-korekai-lht-fuji",
       "posted_at": "2026-11-30"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/mobile/amp/2612/01/news061.html",
+      "posted_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580",
+      "posted_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/pcuser/amp/2612/01/news068.html",
+      "posted_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2611-apple-smart-glasses-siri-ai",
+      "posted_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2611-kindle-2026-review?page=2",
+      "posted_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/windows11-android-monitor",
+      "posted_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.4gamer.net/games/010/G101056/20261201037",
+      "posted_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.4gamer.net/games/421/G042182/20261130029",
+      "posted_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.famitsu.com/schedule/ps5/202612?options=none",
+      "posted_at": "2026-12-01"
     }
   ]
 }
