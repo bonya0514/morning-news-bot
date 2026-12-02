@@ -1,74 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/pcuser/articles/2611/22/news002.html",
-      "posted_at": "2026-11-25"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/454/4454293",
-      "posted_at": "2026-11-25"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/453/4453818/3",
-      "posted_at": "2026-11-25"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2611-xiaomi-clip-earcuff-earphones",
-      "posted_at": "2026-11-25"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/macbook-neo-2-ipad-spring-update",
-      "posted_at": "2026-11-25"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2611-google-foldable-smartphone-app-requirement-2027",
-      "posted_at": "2026-11-25"
-    },
-    {
-      "url": "https://www.4gamer.net/script/ad/click_2024_winter_game.php?url=14",
-      "posted_at": "2026-11-25"
-    },
-    {
-      "url": "https://www.4gamer.net/script/ad/click_4Gamer_Winter_Fes_2025.php?url=48",
-      "posted_at": "2026-11-25"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202611/94935",
-      "posted_at": "2026-11-25"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/pcuser/amp/2611/25/news033_2.html",
-      "posted_at": "2026-11-26"
-    },
-    {
-      "url": "https://built.itmedia.co.jp/bt/articles/2611/25/news071.html",
-      "posted_at": "2026-11-26"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/26/news012.html",
-      "posted_at": "2026-11-26"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/motorola-signature_launch",
-      "posted_at": "2026-11-26"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2611-iphone-18-and-iphone-air-2-dummy-models-leaked",
-      "posted_at": "2026-11-26"
-    },
-    {
-      "url": "https://www.4gamer.net/games/019/G101928/20261125061",
-      "posted_at": "2026-11-26"
-    },
-    {
-      "url": "https://www.4gamer.net/games/946/G094686/20261120042/index_2.html",
-      "posted_at": "2026-11-26"
-    },
-    {
-      "url": "https://www.4gamer.net/games/061/G106150/20261125052",
-      "posted_at": "2026-11-26"
-    },
-    {
       "url": "https://ascii.jp/ai",
       "posted_at": "2026-11-27"
     },
@@ -215,6 +147,30 @@
     {
       "url": "https://www.famitsu.com/schedule/ps5/202612?options=none",
       "posted_at": "2026-12-01"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2611-mid-range-android-smartphones",
+      "posted_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-ad-blocker-hacks-every-android-user-should-know",
+      "posted_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-i-added-android-auto-to-my-old-car-for-20-without-replacing-the-stereo",
+      "posted_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/95866",
+      "posted_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/95808",
+      "posted_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/95783",
+      "posted_at": "2026-12-03"
     }
   ]
 }
