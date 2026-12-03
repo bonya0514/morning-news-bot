@@ -1,38 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://ascii.jp/ai",
-      "posted_at": "2026-11-27"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/454/4454603",
-      "posted_at": "2026-11-27"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2611-xreal-aura-review",
-      "posted_at": "2026-11-27"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/meta-greenhouse-gas-emissions-target-review",
-      "posted_at": "2026-11-27"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2611-oura-ring-can-now-plan-jet-lag-recovery-starting-next-flight",
-      "posted_at": "2026-11-27"
-    },
-    {
-      "url": "https://www.4gamer.net/games/709/G070944/20261127007",
-      "posted_at": "2026-11-27"
-    },
-    {
-      "url": "https://www.4gamer.net/games/129/G012999/20261127004",
-      "posted_at": "2026-11-27"
-    },
-    {
-      "url": "https://www.4gamer.net/games/983/G098319/20261126025",
-      "posted_at": "2026-11-27"
-    },
-    {
       "url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news049.html",
       "posted_at": "2026-11-28"
     },
@@ -183,6 +151,42 @@
     {
       "url": "https://www.famitsu.com/article/202612/95809",
       "posted_at": "2026-12-03"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682",
+      "posted_at": "2026-12-04"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/business/articles/2612/02/news056.html",
+      "posted_at": "2026-12-04"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/457/4457434?topnew=5",
+      "posted_at": "2026-12-04"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/winamp-revival-streaming",
+      "posted_at": "2026-12-04"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-openai-funding-struggle-ai-investment",
+      "posted_at": "2026-12-04"
+    },
+    {
+      "url": "https://www.gizmodo.jp/category/product/3681",
+      "posted_at": "2026-12-04"
+    },
+    {
+      "url": "https://www.4gamer.net/games/010/G101055/20261203005/index_2.html",
+      "posted_at": "2026-12-04"
+    },
+    {
+      "url": "https://www.4gamer.net/games/010/G101055/20261203005",
+      "posted_at": "2026-12-04"
+    },
+    {
+      "url": "https://www.4gamer.net/games/041/G104143/20261203022/index_2.html",
+      "posted_at": "2026-12-04"
     }
   ]
 }
