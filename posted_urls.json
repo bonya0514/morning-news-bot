@@ -1,34 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news049.html",
-      "posted_at": "2026-11-28"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product/3630",
-      "posted_at": "2026-11-28"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product/2",
-      "posted_at": "2026-11-28"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2611-like-a-dragon-series-summary",
-      "posted_at": "2026-11-28"
-    },
-    {
-      "url": "https://www.famitsu.com/schedule/switch2/202612?options=none",
-      "posted_at": "2026-11-28"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202611/95201",
-      "posted_at": "2026-11-28"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202611/94838",
-      "posted_at": "2026-11-28"
-    },
-    {
       "url": "https://www.itmedia.co.jp/pcuser/subtop/archive",
       "posted_at": "2026-11-29"
     },
@@ -223,6 +195,42 @@
     {
       "url": "https://www.4gamer.net/games/046/G104608/20261204031",
       "posted_at": "2026-12-04"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/subtop/news",
+      "posted_at": "2026-12-05"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714",
+      "posted_at": "2026-12-05"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news034.html",
+      "posted_at": "2026-12-05"
+    },
+    {
+      "url": "https://www.gizmodo.jp/category/product",
+      "posted_at": "2026-12-05"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2611-kindle-2026-review?page=3",
+      "posted_at": "2026-12-05"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2611-nothing-black-friday-sale-2026",
+      "posted_at": "2026-12-05"
+    },
+    {
+      "url": "https://www.4gamer.net/games/014/G101402/20261204038",
+      "posted_at": "2026-12-05"
+    },
+    {
+      "url": "https://www.4gamer.net/games/014/G101402/20261204038/screenshot.html?num=005",
+      "posted_at": "2026-12-05"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/95997",
+      "posted_at": "2026-12-05"
     }
   ]
 }
