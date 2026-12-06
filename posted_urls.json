@@ -1,38 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/pcuser/subtop/archive",
-      "posted_at": "2026-11-29"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/454/4454293/4",
-      "posted_at": "2026-11-29"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/455/4455211",
-      "posted_at": "2026-11-29"
-    },
-    {
-      "url": "https://www.gizmodo.jp",
-      "posted_at": "2026-11-29"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2611-korekai-lht-fuji",
-      "posted_at": "2026-11-29"
-    },
-    {
-      "url": "https://www.lifehacker.jp/category/moneyhack",
-      "posted_at": "2026-11-29"
-    },
-    {
-      "url": "https://www.4gamer.net/games/015/G101576/20261126002",
-      "posted_at": "2026-11-29"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202611/95382",
-      "posted_at": "2026-11-29"
-    },
-    {
       "url": "https://www.itmedia.co.jp/pcuser/amp/2611/29/news006_2.html",
       "posted_at": "2026-11-30"
     },
@@ -231,6 +199,42 @@
     {
       "url": "https://www.famitsu.com/article/202612/95997",
       "posted_at": "2026-12-05"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/pcuser/amp/2612/06/news003.html",
+      "posted_at": "2026-12-06"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/subtop/archive",
+      "posted_at": "2026-12-06"
+    },
+    {
+      "url": "https://ascii.jp/ai",
+      "posted_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-i-switched-back-to-a-phone-with-a-headphone-jack-phd",
+      "posted_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-google-maps-remembers-tons",
+      "posted_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/home-security-tips-for-holiday-travel",
+      "posted_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.4gamer.net/games/954/G095479/20261129002",
+      "posted_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.4gamer.net/games/848/G084887/20261204055",
+      "posted_at": "2026-12-06"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/96168",
+      "posted_at": "2026-12-06"
     }
   ]
 }
