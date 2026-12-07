@@ -1,26 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/pcuser/amp/2611/29/news006_2.html",
-      "posted_at": "2026-11-30"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/26/news038.html",
-      "posted_at": "2026-11-30"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2611-oura-ring-can-now-plan-jet-lag-recovery-starting-next-flight",
-      "posted_at": "2026-11-30"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2611-like-a-dragon-series-summary",
-      "posted_at": "2026-11-30"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2611-korekai-lht-fuji",
-      "posted_at": "2026-11-30"
-    },
-    {
       "url": "https://www.itmedia.co.jp/mobile/amp/2612/01/news061.html",
       "posted_at": "2026-12-01"
     },
@@ -235,6 +215,42 @@
     {
       "url": "https://www.famitsu.com/article/202612/96168",
       "posted_at": "2026-12-06"
+    },
+    {
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news041.html",
+      "posted_at": "2026-12-07"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+      "posted_at": "2026-12-07"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/457/4457081",
+      "posted_at": "2026-12-07"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/meta-ai-hardware-development-smartphone",
+      "posted_at": "2026-12-07"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/climate_change_submarine_cable-risk",
+      "posted_at": "2026-12-07"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-ulanzi-ma67-smartphone-stand",
+      "posted_at": "2026-12-07"
+    },
+    {
+      "url": "https://www.4gamer.net/games/046/G104608/20261204031/index_2.html",
+      "posted_at": "2026-12-07"
+    },
+    {
+      "url": "https://www.4gamer.net/games/056/G105630/20261203046",
+      "posted_at": "2026-12-07"
+    },
+    {
+      "url": "https://www.4gamer.net/games/998/G099824/20261206015",
+      "posted_at": "2026-12-07"
     }
   ]
 }
