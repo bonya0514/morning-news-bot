@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/mobile/amp/2612/01/news061.html",
-      "posted_at": "2026-12-01"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580",
-      "posted_at": "2026-12-01"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/pcuser/amp/2612/01/news068.html",
-      "posted_at": "2026-12-01"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2611-apple-smart-glasses-siri-ai",
-      "posted_at": "2026-12-01"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2611-kindle-2026-review?page=2",
-      "posted_at": "2026-12-01"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/windows11-android-monitor",
-      "posted_at": "2026-12-01"
-    },
-    {
-      "url": "https://www.4gamer.net/games/010/G101056/20261201037",
-      "posted_at": "2026-12-01"
-    },
-    {
-      "url": "https://www.4gamer.net/games/421/G042182/20261130029",
-      "posted_at": "2026-12-01"
-    },
-    {
-      "url": "https://www.famitsu.com/schedule/ps5/202612?options=none",
-      "posted_at": "2026-12-01"
-    },
-    {
       "url": "https://www.lifehacker.jp/article/2611-mid-range-android-smartphones",
       "posted_at": "2026-12-03"
     },
@@ -251,6 +215,42 @@
     {
       "url": "https://www.4gamer.net/games/998/G099824/20261206015",
       "posted_at": "2026-12-07"
+    },
+    {
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news026.html",
+      "posted_at": "2026-12-08"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html",
+      "posted_at": "2026-12-08"
+    },
+    {
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/07/news050.html",
+      "posted_at": "2026-12-08"
+    },
+    {
+      "url": "https://www.gizmodo.jp/articles/10",
+      "posted_at": "2026-12-08"
+    },
+    {
+      "url": "https://www.gizmodo.jp",
+      "posted_at": "2026-12-08"
+    },
+    {
+      "url": "https://www.gizmodo.jp/category/product/3667",
+      "posted_at": "2026-12-08"
+    },
+    {
+      "url": "https://www.4gamer.net/games/865/G086595/20261208019",
+      "posted_at": "2026-12-08"
+    },
+    {
+      "url": "https://www.4gamer.net/games/421/G042182/20261207038",
+      "posted_at": "2026-12-08"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/95796",
+      "posted_at": "2026-12-08"
     }
   ]
 }
