@@ -1,78 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/business/articles/2612/02/news056.html",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/457/4457434?topnew=5",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/winamp-revival-streaming",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-openai-funding-struggle-ai-investment",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product/3681",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.4gamer.net/games/010/G101055/20261203005/index_2.html",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.4gamer.net/games/010/G101055/20261203005",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.4gamer.net/games/041/G104143/20261203022/index_2.html",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news006.html",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/454/4454695",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "http://wapi.gizmodo.jp/redirect.php?rid=61515",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.gizmodo.jp/articles",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product/3639",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.4gamer.net/games/052/G105202/20261204017",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.4gamer.net/games/527/G052700/20261204003",
-      "posted_at": "2026-12-04"
-    },
-    {
-      "url": "https://www.4gamer.net/games/046/G104608/20261204031",
-      "posted_at": "2026-12-04"
-    },
-    {
       "url": "https://www.itmedia.co.jp/aiplus/subtop/news",
       "posted_at": "2026-12-05"
     },
@@ -287,6 +215,42 @@
     {
       "url": "https://www.4gamer.net/games/775/G077563/20261210011",
       "posted_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/mobile/amp/2612/10/news094.html",
+      "posted_at": "2026-12-11"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news019.html",
+      "posted_at": "2026-12-11"
+    },
+    {
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news026.html",
+      "posted_at": "2026-12-11"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-huawei-pura-x-max-global",
+      "posted_at": "2026-12-11"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-smartphone-pc-price-hike-2027",
+      "posted_at": "2026-12-11"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-google-from-using-your-search-history-to-train-its-ai",
+      "posted_at": "2026-12-11"
+    },
+    {
+      "url": "https://www.4gamer.net/games/066/G106610/20261211047",
+      "posted_at": "2026-12-11"
+    },
+    {
+      "url": "https://www.4gamer.net/games/013/G101397/20261211049",
+      "posted_at": "2026-12-11"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/96865",
+      "posted_at": "2026-12-11"
     }
   ]
 }
