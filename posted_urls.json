@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/aiplus/subtop/news",
-      "posted_at": "2026-12-05"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714",
-      "posted_at": "2026-12-05"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news034.html",
-      "posted_at": "2026-12-05"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product",
-      "posted_at": "2026-12-05"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2611-kindle-2026-review?page=3",
-      "posted_at": "2026-12-05"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2611-nothing-black-friday-sale-2026",
-      "posted_at": "2026-12-05"
-    },
-    {
-      "url": "https://www.4gamer.net/games/014/G101402/20261204038",
-      "posted_at": "2026-12-05"
-    },
-    {
-      "url": "https://www.4gamer.net/games/014/G101402/20261204038/screenshot.html?num=005",
-      "posted_at": "2026-12-05"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/95997",
-      "posted_at": "2026-12-05"
-    },
-    {
       "url": "https://www.itmedia.co.jp/pcuser/amp/2612/06/news003.html",
       "posted_at": "2026-12-06"
     },
@@ -251,6 +215,42 @@
     {
       "url": "https://www.famitsu.com/article/202612/96865",
       "posted_at": "2026-12-11"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/author/116751",
+      "posted_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940",
+      "posted_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+      "posted_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/machi-ya-s12pro-review-994339?page=2",
+      "posted_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-nothing-ear-note-ai-device",
+      "posted_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-10-find-my-hacks-every-iphone-user-should-know",
+      "posted_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.4gamer.net/games/041/G104158/20261211067",
+      "posted_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.4gamer.net/games/938/G093811/20261211068",
+      "posted_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.4gamer.net/games/897/G089770/20261211024",
+      "posted_at": "2026-12-12"
     }
   ]
 }
