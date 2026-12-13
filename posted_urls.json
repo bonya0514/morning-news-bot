@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/pcuser/amp/2612/06/news003.html",
-      "posted_at": "2026-12-06"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/subtop/archive",
-      "posted_at": "2026-12-06"
-    },
-    {
-      "url": "https://ascii.jp/ai",
-      "posted_at": "2026-12-06"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2612-i-switched-back-to-a-phone-with-a-headphone-jack-phd",
-      "posted_at": "2026-12-06"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2612-google-maps-remembers-tons",
-      "posted_at": "2026-12-06"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/home-security-tips-for-holiday-travel",
-      "posted_at": "2026-12-06"
-    },
-    {
-      "url": "https://www.4gamer.net/games/954/G095479/20261129002",
-      "posted_at": "2026-12-06"
-    },
-    {
-      "url": "https://www.4gamer.net/games/848/G084887/20261204055",
-      "posted_at": "2026-12-06"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/96168",
-      "posted_at": "2026-12-06"
-    },
-    {
       "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news041.html",
       "posted_at": "2026-12-07"
     },
@@ -251,6 +215,42 @@
     {
       "url": "https://www.4gamer.net/games/897/G089770/20261211024",
       "posted_at": "2026-12-12"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/pcuser/amp/2612/13/news005.html",
+      "posted_at": "2026-12-13"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/459/4459766",
+      "posted_at": "2026-12-13"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/458/4458648",
+      "posted_at": "2026-12-13"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-plaud-one-ai-earphones-review",
+      "posted_at": "2026-12-13"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-marvel-ai-future-kevin-feige",
+      "posted_at": "2026-12-13"
+    },
+    {
+      "url": "https://www.lifehacker.jp/keyword/claude",
+      "posted_at": "2026-12-13"
+    },
+    {
+      "url": "https://www.4gamer.net/games/013/G101399/20261211012",
+      "posted_at": "2026-12-13"
+    },
+    {
+      "url": "https://www.4gamer.net/games/066/G106678/20261213001",
+      "posted_at": "2026-12-13"
+    },
+    {
+      "url": "https://www.4gamer.net/games/065/G106591/screenshot.html?mode=thumbs",
+      "posted_at": "2026-12-13"
     }
   ]
 }
