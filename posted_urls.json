@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news041.html",
-      "posted_at": "2026-12-07"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
-      "posted_at": "2026-12-07"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/457/4457081",
-      "posted_at": "2026-12-07"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/meta-ai-hardware-development-smartphone",
-      "posted_at": "2026-12-07"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/climate_change_submarine_cable-risk",
-      "posted_at": "2026-12-07"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-ulanzi-ma67-smartphone-stand",
-      "posted_at": "2026-12-07"
-    },
-    {
-      "url": "https://www.4gamer.net/games/046/G104608/20261204031/index_2.html",
-      "posted_at": "2026-12-07"
-    },
-    {
-      "url": "https://www.4gamer.net/games/056/G105630/20261203046",
-      "posted_at": "2026-12-07"
-    },
-    {
-      "url": "https://www.4gamer.net/games/998/G099824/20261206015",
-      "posted_at": "2026-12-07"
-    },
-    {
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news026.html",
       "posted_at": "2026-12-08"
     },
@@ -251,6 +215,42 @@
     {
       "url": "https://www.4gamer.net/games/065/G106591/screenshot.html?mode=thumbs",
       "posted_at": "2026-12-13"
+    },
+    {
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958",
+      "posted_at": "2026-12-14"
+    },
+    {
+      "url": "https://ascii.jp/ai",
+      "posted_at": "2026-12-14"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/459/4459190",
+      "posted_at": "2026-12-14"
+    },
+    {
+      "url": "http://wapi.gizmodo.jp/redirect.php?rid=53394",
+      "posted_at": "2026-12-14"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-costorypo-methaphone-review1-1187118011",
+      "posted_at": "2026-12-14"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-android-18-steal-features-ios-27",
+      "posted_at": "2026-12-14"
+    },
+    {
+      "url": "https://www.4gamer.net/games/999/G999901/20261211010",
+      "posted_at": "2026-12-14"
+    },
+    {
+      "url": "https://www.4gamer.net/games/040/G004099/20261213007",
+      "posted_at": "2026-12-14"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/97263",
+      "posted_at": "2026-12-14"
     }
   ]
 }
