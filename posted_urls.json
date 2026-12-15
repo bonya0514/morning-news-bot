@@ -1,78 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news026.html",
-      "posted_at": "2026-12-08"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html",
-      "posted_at": "2026-12-08"
-    },
-    {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/07/news050.html",
-      "posted_at": "2026-12-08"
-    },
-    {
-      "url": "https://www.gizmodo.jp/articles/10",
-      "posted_at": "2026-12-08"
-    },
-    {
-      "url": "https://www.gizmodo.jp",
-      "posted_at": "2026-12-08"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product/3667",
-      "posted_at": "2026-12-08"
-    },
-    {
-      "url": "https://www.4gamer.net/games/865/G086595/20261208019",
-      "posted_at": "2026-12-08"
-    },
-    {
-      "url": "https://www.4gamer.net/games/421/G042182/20261207038",
-      "posted_at": "2026-12-08"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/95796",
-      "posted_at": "2026-12-08"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news055.html",
-      "posted_at": "2026-12-09"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/subtop/archive",
-      "posted_at": "2026-12-09"
-    },
-    {
-      "url": "https://built.itmedia.co.jp/bt/articles/2612/09/news057.html",
-      "posted_at": "2026-12-09"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/iphone-duo-apple-case-review",
-      "posted_at": "2026-12-09"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product/3609",
-      "posted_at": "2026-12-09"
-    },
-    {
-      "url": "http://wapi.lifehacker.jp/redirect.php?rid=58316",
-      "posted_at": "2026-12-09"
-    },
-    {
-      "url": "https://www.4gamer.net/games/040/G004099/20261206017",
-      "posted_at": "2026-12-09"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/95794",
-      "posted_at": "2026-12-09"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/96282",
-      "posted_at": "2026-12-09"
-    },
-    {
       "url": "https://monoist.itmedia.co.jp/mn/articles/2612/10/news065.html",
       "posted_at": "2026-12-10"
     },
@@ -251,6 +179,38 @@
     {
       "url": "https://www.famitsu.com/article/202612/97263",
       "posted_at": "2026-12-14"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/subtop/news",
+      "posted_at": "2026-12-16"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025",
+      "posted_at": "2026-12-16"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049",
+      "posted_at": "2026-12-16"
+    },
+    {
+      "url": "https://www.gizmodo.jp",
+      "posted_at": "2026-12-16"
+    },
+    {
+      "url": "https://www.gizmodo.jp/tag/iphone/29",
+      "posted_at": "2026-12-16"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/niantic-spatial-vega-3d-map-ai",
+      "posted_at": "2026-12-16"
+    },
+    {
+      "url": "https://www.4gamer.net/script/ad/click_2024_winter_game.php?url=14",
+      "posted_at": "2026-12-16"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/97405",
+      "posted_at": "2026-12-16"
     }
   ]
 }
