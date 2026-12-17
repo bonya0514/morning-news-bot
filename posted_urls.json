@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/10/news065.html",
-      "posted_at": "2026-12-10"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news029.html",
-      "posted_at": "2026-12-10"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/pcuser/amp/2612/10/news071_2.html",
-      "posted_at": "2026-12-10"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/msi-stealth-16-ai-plus-2026-review",
-      "posted_at": "2026-12-10"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2612-galaxy-z-fold-8-foldable-wireless-keyboard",
-      "posted_at": "2026-12-10"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2612-amazon-lht-ranking-gadget",
-      "posted_at": "2026-12-10"
-    },
-    {
-      "url": "https://www.4gamer.net/games/948/G094835/20261210021",
-      "posted_at": "2026-12-10"
-    },
-    {
-      "url": "https://www.4gamer.net/games/024/G102430/20261210018",
-      "posted_at": "2026-12-10"
-    },
-    {
-      "url": "https://www.4gamer.net/games/775/G077563/20261210011",
-      "posted_at": "2026-12-10"
-    },
-    {
       "url": "https://www.itmedia.co.jp/mobile/amp/2612/10/news094.html",
       "posted_at": "2026-12-11"
     },
@@ -279,6 +243,34 @@
     {
       "url": "https://www.famitsu.com/article/202612/96869",
       "posted_at": "2026-12-16"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/460/4460742",
+      "posted_at": "2026-12-17"
+    },
+    {
+      "url": "https://www.gizmodo.jp/tag/smartphone/112",
+      "posted_at": "2026-12-17"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-apple-ai-products-2027",
+      "posted_at": "2026-12-17"
+    },
+    {
+      "url": "https://www.lifehacker.jp/category/mental",
+      "posted_at": "2026-12-17"
+    },
+    {
+      "url": "https://www.4gamer.net/games/034/G103463/20261216035",
+      "posted_at": "2026-12-17"
+    },
+    {
+      "url": "https://www.4gamer.net/games/066/G106656/20261211071",
+      "posted_at": "2026-12-17"
+    },
+    {
+      "url": "https://www.4gamer.net/games/067/G106758/screenshot.html?mode=thumbs",
+      "posted_at": "2026-12-17"
     }
   ]
 }
