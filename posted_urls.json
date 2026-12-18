@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/mobile/amp/2612/10/news094.html",
-      "posted_at": "2026-12-11"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news019.html",
-      "posted_at": "2026-12-11"
-    },
-    {
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news026.html",
-      "posted_at": "2026-12-11"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-huawei-pura-x-max-global",
-      "posted_at": "2026-12-11"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-smartphone-pc-price-hike-2027",
-      "posted_at": "2026-12-11"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2612-google-from-using-your-search-history-to-train-its-ai",
-      "posted_at": "2026-12-11"
-    },
-    {
-      "url": "https://www.4gamer.net/games/066/G106610/20261211047",
-      "posted_at": "2026-12-11"
-    },
-    {
-      "url": "https://www.4gamer.net/games/013/G101397/20261211049",
-      "posted_at": "2026-12-11"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/96865",
-      "posted_at": "2026-12-11"
-    },
-    {
       "url": "https://www.itmedia.co.jp/author/116751",
       "posted_at": "2026-12-12"
     },
@@ -271,6 +235,42 @@
     {
       "url": "https://www.4gamer.net/games/067/G106758/screenshot.html?mode=thumbs",
       "posted_at": "2026-12-17"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104",
+      "posted_at": "2026-12-18"
+    },
+    {
+      "url": "https://weekly.ascii.jp/elem/000/004/462/4462029",
+      "posted_at": "2026-12-18"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/462/4462029",
+      "posted_at": "2026-12-18"
+    },
+    {
+      "url": "http://wapi.gizmodo.jp/redirect.php?rid=47692",
+      "posted_at": "2026-12-18"
+    },
+    {
+      "url": "http://wapi.lifehacker.jp/redirect.php?rid=66668",
+      "posted_at": "2026-12-18"
+    },
+    {
+      "url": "https://www.lifehacker.jp/author/yamazaki_shunsuke",
+      "posted_at": "2026-12-18"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/97691",
+      "posted_at": "2026-12-18"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/97679",
+      "posted_at": "2026-12-18"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/97074",
+      "posted_at": "2026-12-18"
     }
   ]
 }
