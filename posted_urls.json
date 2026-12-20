@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/pcuser/amp/2612/13/news005.html",
-      "posted_at": "2026-12-13"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/459/4459766",
-      "posted_at": "2026-12-13"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/458/4458648",
-      "posted_at": "2026-12-13"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-plaud-one-ai-earphones-review",
-      "posted_at": "2026-12-13"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-marvel-ai-future-kevin-feige",
-      "posted_at": "2026-12-13"
-    },
-    {
-      "url": "https://www.lifehacker.jp/keyword/claude",
-      "posted_at": "2026-12-13"
-    },
-    {
-      "url": "https://www.4gamer.net/games/013/G101399/20261211012",
-      "posted_at": "2026-12-13"
-    },
-    {
-      "url": "https://www.4gamer.net/games/066/G106678/20261213001",
-      "posted_at": "2026-12-13"
-    },
-    {
-      "url": "https://www.4gamer.net/games/065/G106591/screenshot.html?mode=thumbs",
-      "posted_at": "2026-12-13"
-    },
-    {
       "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958",
       "posted_at": "2026-12-14"
     },
@@ -271,6 +235,38 @@
     {
       "url": "https://www.famitsu.com/article/202612/97587",
       "posted_at": "2026-12-19"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/20/news004_2.html",
+      "posted_at": "2026-12-20"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/462/4462530",
+      "posted_at": "2026-12-20"
+    },
+    {
+      "url": "https://www.gizmodo.jp/articles/3",
+      "posted_at": "2026-12-20"
+    },
+    {
+      "url": "https://www.gizmodo.jp/articles",
+      "posted_at": "2026-12-20"
+    },
+    {
+      "url": "https://www.gizmodo.jp/category/product/148",
+      "posted_at": "2026-12-20"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/97597",
+      "posted_at": "2026-12-20"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/95252",
+      "posted_at": "2026-12-20"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/97899",
+      "posted_at": "2026-12-20"
     }
   ]
 }
