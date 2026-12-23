@@ -1,106 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/aiplus/subtop/news",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.gizmodo.jp",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.gizmodo.jp/tag/iphone/29",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/niantic-spatial-vega-3d-map-ai",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.4gamer.net/script/ad/click_2024_winter_game.php?url=14",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/97405",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news017.html",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/461/4461027",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/iphone-privacy-display-rumor",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-upcoming-apple-products-2027",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/machi-ya-sleeperspeaker-review2-980546",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.4gamer.net/games/052/G105202/20261211031",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.4gamer.net/games/918/G091829/20261216013",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.4gamer.net/games/512/G051239/20261216010/index_2.html",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/460/4460462",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/458/4458648/galleryimg.html?num=1",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/460/4460462/4",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-claude-iphone-widget",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2612-android-as-pc-desktop-mode",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.4gamer.net/games/065/G106590/screenshot.html?num=006",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/96787",
-      "posted_at": "2026-12-16"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/96869",
-      "posted_at": "2026-12-16"
-    },
-    {
       "url": "https://ascii.jp/elem/000/004/460/4460742",
       "posted_at": "2026-12-17"
     },
@@ -303,6 +203,42 @@
     {
       "url": "https://www.famitsu.com/article/202612/97726",
       "posted_at": "2026-12-22"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/subtop/news",
+      "posted_at": "2026-12-23"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317",
+      "posted_at": "2026-12-23"
+    },
+    {
+      "url": "https://weekly.ascii.jp/elem/000/004/463/4463270",
+      "posted_at": "2026-12-23"
+    },
+    {
+      "url": "http://wapi.gizmodo.jp/redirect.php?rid=79649",
+      "posted_at": "2026-12-23"
+    },
+    {
+      "url": "https://www.gizmodo.jp",
+      "posted_at": "2026-12-23"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/3coins-spiral-hanger-review",
+      "posted_at": "2026-12-23"
+    },
+    {
+      "url": "https://www.4gamer.net/games/068/G106855",
+      "posted_at": "2026-12-23"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/97941",
+      "posted_at": "2026-12-23"
+    },
+    {
+      "url": "https://www.famitsu.com/article/202612/97553",
+      "posted_at": "2026-12-23"
     }
   ]
 }
