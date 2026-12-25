@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104",
-      "posted_at": "2026-12-18"
-    },
-    {
-      "url": "https://weekly.ascii.jp/elem/000/004/462/4462029",
-      "posted_at": "2026-12-18"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/462/4462029",
-      "posted_at": "2026-12-18"
-    },
-    {
-      "url": "http://wapi.gizmodo.jp/redirect.php?rid=47692",
-      "posted_at": "2026-12-18"
-    },
-    {
-      "url": "http://wapi.lifehacker.jp/redirect.php?rid=66668",
-      "posted_at": "2026-12-18"
-    },
-    {
-      "url": "https://www.lifehacker.jp/author/yamazaki_shunsuke",
-      "posted_at": "2026-12-18"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/97691",
-      "posted_at": "2026-12-18"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/97679",
-      "posted_at": "2026-12-18"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/97074",
-      "posted_at": "2026-12-18"
-    },
-    {
       "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195",
       "posted_at": "2026-12-19"
     },
@@ -247,6 +211,38 @@
     {
       "url": "https://www.4gamer.net/games/030/G103034/20261216051/index_2.html",
       "posted_at": "2026-12-24"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/463/4463270",
+      "posted_at": "2026-12-25"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/463/4463601",
+      "posted_at": "2026-12-25"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/ikko_mindone-2",
+      "posted_at": "2026-12-25"
+    },
+    {
+      "url": "https://www.gizmodo.jp/category/product",
+      "posted_at": "2026-12-25"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/b3062568-c021-4276-bc8d-6c9189e28246",
+      "posted_at": "2026-12-25"
+    },
+    {
+      "url": "https://www.4gamer.net/games/070/G107003/screenshot.html",
+      "posted_at": "2026-12-25"
+    },
+    {
+      "url": "https://www.4gamer.net/games/999/G999905/20261218059",
+      "posted_at": "2026-12-25"
+    },
+    {
+      "url": "https://www.4gamer.net/games/945/G094534/20261223039/screenshot.html",
+      "posted_at": "2026-12-25"
     }
   ]
 }
