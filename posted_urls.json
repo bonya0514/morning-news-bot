@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195",
-      "posted_at": "2026-12-19"
-    },
-    {
-      "url": "https://monoist.itmedia.co.jp/keywords/network.html",
-      "posted_at": "2026-12-19"
-    },
-    {
-      "url": "https://www.itmedia.co.jp",
-      "posted_at": "2026-12-19"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-nothing-ear-note-review?page=4",
-      "posted_at": "2026-12-19"
-    },
-    {
-      "url": "https://www.gizmodo.jp/articles/4",
-      "posted_at": "2026-12-19"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/google-samsung-intelligent-eyewear-review",
-      "posted_at": "2026-12-19"
-    },
-    {
-      "url": "https://www.4gamer.net/games/917/G091773/20261219001",
-      "posted_at": "2026-12-19"
-    },
-    {
-      "url": "https://www.4gamer.net/games/758/G075801/20261218021",
-      "posted_at": "2026-12-19"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/97587",
-      "posted_at": "2026-12-19"
-    },
-    {
       "url": "https://www.itmedia.co.jp/pcuser/articles/2612/20/news004_2.html",
       "posted_at": "2026-12-20"
     },
@@ -243,6 +207,42 @@
     {
       "url": "https://www.4gamer.net/games/945/G094534/20261223039/screenshot.html",
       "posted_at": "2026-12-25"
+    },
+    {
+      "url": "https://techtarget.itmedia.co.jp/tt/article/2612/24/2000004350",
+      "posted_at": "2026-12-26"
+    },
+    {
+      "url": "https://techtarget.itmedia.co.jp/tt/article/2612/22/2000004251",
+      "posted_at": "2026-12-26"
+    },
+    {
+      "url": "https://weekly.ascii.jp/elem/000/004/463/4463031",
+      "posted_at": "2026-12-26"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-lht-cmf-phone-2-pro-review-adq",
+      "posted_at": "2026-12-26"
+    },
+    {
+      "url": "https://www.gizmodo.jp/category/product/2524",
+      "posted_at": "2026-12-26"
+    },
+    {
+      "url": "https://www.gizmodo.jp/category/product/2334",
+      "posted_at": "2026-12-26"
+    },
+    {
+      "url": "https://www.4gamer.net/games/029/G102919/20261224007/index_2.html",
+      "posted_at": "2026-12-26"
+    },
+    {
+      "url": "https://www.4gamer.net/games/983/G098365/20261225005",
+      "posted_at": "2026-12-26"
+    },
+    {
+      "url": "https://www.4gamer.net/games/918/G091863/20261221019",
+      "posted_at": "2026-12-26"
     }
   ]
 }
