@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194",
-      "posted_at": "2026-12-21"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/limage/2612/18/2000004195/10015278",
-      "posted_at": "2026-12-21"
-    },
-    {
-      "url": "https://ascii.jp/serialarticles/3001399",
-      "posted_at": "2026-12-21"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-nothing-ear-note-review",
-      "posted_at": "2026-12-21"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-tecno-future-lens-2026-turret-camera",
-      "posted_at": "2026-12-21"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2611-jbl-bluetooth-speaker-essential-line",
-      "posted_at": "2026-12-21"
-    },
-    {
-      "url": "https://www.4gamer.net/games/044/G104457/20261217022",
-      "posted_at": "2026-12-21"
-    },
-    {
-      "url": "https://www.4gamer.net/games/520/G052062/20261217044",
-      "posted_at": "2026-12-21"
-    },
-    {
-      "url": "https://www.4gamer.net/games/933/G093331/20261218006",
-      "posted_at": "2026-12-21"
-    },
-    {
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269",
       "posted_at": "2026-12-22"
     },
@@ -247,6 +211,42 @@
     {
       "url": "https://www.famitsu.com/article/202612/98457",
       "posted_at": "2026-12-27"
+    },
+    {
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416",
+      "posted_at": "2026-12-28"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/463/4463031?focus=1",
+      "posted_at": "2026-12-28"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/463/4463031",
+      "posted_at": "2026-12-28"
+    },
+    {
+      "url": "https://www.gizmodo.jp/category/product/3704",
+      "posted_at": "2026-12-28"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/nothing_phone-5a-lite",
+      "posted_at": "2026-12-28"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-good-company-lab-vol19?page=3",
+      "posted_at": "2026-12-28"
+    },
+    {
+      "url": "https://www.4gamer.net/games/945/G094526/20261224009/index_2.html",
+      "posted_at": "2026-12-28"
+    },
+    {
+      "url": "https://www.4gamer.net/games/034/G103463/20261224030/index_2.html",
+      "posted_at": "2026-12-28"
+    },
+    {
+      "url": "https://www.famitsu.com/schedule/switch/202612?genre=rpg",
+      "posted_at": "2026-12-28"
     }
   ]
 }
