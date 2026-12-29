@@ -31,6 +31,7 @@ gunpla_categories:
 gunpla_url_templates:
   - "https://kaigoshinootakunaburogu.com/gunpla-resale-calendar-{year}{month_en}"
   - "https://kaigoshinootakunaburogu.com/gunpla-plasticmodel-resale-{year}{month_en}"
+  - "https://harmonizers-jp.com/gunpla-restock-schedule-{month_en}-{year}"  # 予備（表形式）
 
 # 表示するグレード（前方一致。HGでHGUC/HGCE/HGFC等も含む）
 gunpla_grades:

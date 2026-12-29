@@ -209,7 +209,7 @@ def find_calendar_urls() -> list:
                         urls.append(url)
         except Exception as e:
             print(f"  カレンダーURL検索エラー ({site}): {type(e).__name__}: {e}")
-    return urls[:5]
+    return urls[:6]
 
 
 def clean_text(text: str) -> str:
@@ -247,32 +247,47 @@ def extract_toc(text: str) -> str:
     return "\n".join(toc_lines).strip()
 
 
-def extract_pages(urls: list) -> str:
-    """Tavily extract APIでページ本文を取得（クリーニング済み全文）"""
-    if not urls:
-        return ""
+def _tavily_extract(urls: list, depth: str) -> dict:
+    """Tavily extract APIを1回呼び、{URL: 本文} を返す。失敗URLは理由をログに出す"""
+    pages = {}
     try:
         resp = requests.post(
             "https://api.tavily.com/extract",
             json={
                 "api_key": TAVILY_API_KEY,
                 "urls": urls,
+                "extract_depth": depth,
             },
-            timeout=30,
+            timeout=60,
         )
         resp.raise_for_status()
-        chunks = []
-        for r in resp.json().get("results", []):
-            cleaned = clean_text(r.get("raw_content", ""))
-            print(f"  取得: {r.get('url', '')} (クリーニング後 {len(cleaned)}文字)")
+        data = resp.json()
+        for r in data.get("results", []):
+            cleaned = clean_text(r.get("raw_content") or "")
             if cleaned:
-                chunks.append(f"【{r.get('url', '')}】\n{cleaned}")
-        combined = "\n\n".join(chunks)
-        print(f"  合計テキスト: {len(combined)}文字")
-        return combined
+                pages[r.get("url", "")] = cleaned
+        for f in data.get("failed_results", []):
+            print(f"  ⚠️ 取得失敗({depth}): {f.get('url', '')} / {f.get('error', '')}")
     except Exception as e:
-        print(f"  ページ取得エラー: {type(e).__name__}: {e}")
+        print(f"  ページ取得エラー({depth}): {type(e).__name__}: {e}")
+    return pages
+
+
+def extract_pages(urls: list) -> str:
+    """ページ本文を取得（クリーニング済み全文）。取れなかったURLはadvancedで再取得"""
+    if not urls:
         return ""
+    pages = _tavily_extract(urls, "basic")
+    got = {u.rstrip("/") for u in pages}
+    missing = [u for u in urls if u.rstrip("/") not in got]
+    if missing:
+        print(f"  再取得: {missing}")
+        pages.update(_tavily_extract(missing, "advanced"))
+    for url, text in pages.items():
+        print(f"  取得: {url} (クリーニング後 {len(text)}文字)")
+    combined = "\n\n".join(f"【{url}】\n{text}" for url, text in pages.items())
+    print(f"  合計テキスト: {len(combined)}文字")
+    return combined
 
 
 def get_gunpla_raw() -> str:
@@ -298,7 +313,37 @@ def get_gunpla_raw() -> str:
 
 import re as _re
 
+def parse_table_rows(text: str) -> list:
+    """予備サイトの表（| 画像 | 商品名 | 価格 | 12/03(木) |）を日付見出し形式の行に変換"""
+    row_date = _re.compile(r'^(\d{1,2})/(\d{1,2})\s*[（(](.)[)）]')
+    lines = []
+    for line in text.split("\n"):
+        if not line.strip().startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        idx = next((i for i, c in enumerate(cells) if row_date.match(c)), None)
+        if idx is None or idx < 2:
+            continue
+        m = row_date.match(cells[idx])
+        raw_name = cells[idx - 2]
+        kind = "新作" if "新発売" in raw_name else "再販"
+        name = _re.sub(r'\[PR\].*$|PR\s*DMM.*$|<br\s*/?>|【新発売】', '', raw_name).strip()
+        if name:
+            lines.append(f"## {int(m.group(1))}月{int(m.group(2))}日（{m.group(3)}）{kind}")
+            lines.append(f"### {name}")
+    return lines
+
+
 def parse_gunpla_schedule(text: str) -> list:
+    """本命サイトの見出しをパースし、0件なら予備サイトの表から拾う"""
+    result = _parse_headings(text)
+    if result or _re.search(r'^\s*##\s*\d+月\d+日（', text, _re.M):
+        return result  # 本命ページは取れている（残り予定が0件なだけの場合も含む）
+    print("  ⚠️ 本命カレンダーから取れず、予備サイトの表を使用")
+    return _parse_headings("\n".join(parse_table_rows(text)))
+
+
+def _parse_headings(text: str) -> list:
     """本文/目次から (月, 日, 曜日, 種別, [商品]) を抽出"""
     grades = config.get("gunpla_grades", ["HG", "RG", "MG", "RE/100", "MGSD", "FULL MECHANICS", "EG", "ENTRY GRADE", "PG"])
     # 日付見出し: 「1. 7月6日（月）〜再販予測リスト」(目次) or 「## 7月6日（月）〜」(本文)
@@ -402,7 +447,7 @@ def format_gunpla_schedule(sections: list) -> str:
 
 
 def build_gunpla_message(raw: str) -> str:
-    raw = raw[:12000]  # Groq TPM制限対策
+    raw = raw[:7000]  # Groq TPM制限対策（1分8000トークン）
     prompt = (
         f"以下のページ内容をもとに、ガンプラの新作・再販予定を日本語でまとめてください。\n"
         f"今日は{today_str}です。今日以降の予定だけを対象にしてください。\n\n"
@@ -430,7 +475,7 @@ def build_gunpla_message(raw: str) -> str:
 
 
 def build_gunpla_events_json(raw: str) -> str:
-    raw = raw[:12000]  # Groq TPM制限対策
+    raw = raw[:7000]  # Groq TPM制限対策（1分8000トークン）
     prompt = (
         f"以下のページ内容から、ガンプラの再販・新作発売予定をJSON形式で返してください。\n"
         f"今日は{today_str}です。\n\n"
@@ -581,11 +626,20 @@ def run_gunpla():
         count = register_gunpla_events_from_schedule(sections)
     else:
         # フォールバック: 従来のGroq要約
-        gunpla_body = build_gunpla_message(raw)
+        try:
+            gunpla_body = build_gunpla_message(raw)
+        except Exception as e:
+            print(f"  ❌ Groq要約失敗: {type(e).__name__}: {e}")
+            post_discord(DISCORD_GUNPLA_URL, f"{title}\n\n⚠️ 再販カレンダーを取得できませんでした。サイトを直接確認してください。")
+            return
         post_discord(DISCORD_GUNPLA_URL, f"{title}\n\n{gunpla_body}")
         print("✅ ガンプラ投稿完了")
         print("📅 ガンプラ再販イベント登録中...")
-        count = register_gunpla_events(raw)
+        try:
+            count = register_gunpla_events(raw)
+        except Exception as e:
+            print(f"  ❌ イベント登録失敗: {type(e).__name__}: {e}")
+            count = 0
     print(f"✅ イベント登録完了（{count}件）")
 
 
