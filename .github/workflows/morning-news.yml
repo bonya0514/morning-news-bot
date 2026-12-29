@@ -2,8 +2,8 @@ name: Morning News Bot
 
 on:
   schedule:
-    - cron: "0 22 * * *"
-    - cron: "0 22 1,15 * *"
+    - cron: "17 20 * * *"
+    - cron: "37 20 1,15 * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -18,7 +18,7 @@ on:
 
 jobs:
   daily-news:
-    if: github.event_name == 'workflow_dispatch' && (github.event.inputs.mode == 'news' || github.event.inputs.mode == 'all') || (github.event_name == 'schedule' && github.event.schedule == '0 22 * * *')
+    if: github.event_name == 'workflow_dispatch' && (github.event.inputs.mode == 'news' || github.event.inputs.mode == 'all') || (github.event_name == 'schedule' && github.event.schedule == '17 20 * * *')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -49,7 +49,7 @@ jobs:
         run: python src/bot.py
 
   weekly-gunpla:
-    if: github.event_name == 'workflow_dispatch' && (github.event.inputs.mode == 'gunpla' || github.event.inputs.mode == 'all') || (github.event_name == 'schedule' && github.event.schedule == '0 22 1,15 * *')
+    if: github.event_name == 'workflow_dispatch' && (github.event.inputs.mode == 'gunpla' || github.event.inputs.mode == 'all') || (github.event_name == 'schedule' && github.event.schedule == '37 20 1,15 * *')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
