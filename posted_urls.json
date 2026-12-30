@@ -1,78 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269",
-      "posted_at": "2026-12-22"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267",
-      "posted_at": "2026-12-22"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/462/4462554",
-      "posted_at": "2026-12-22"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product/231",
-      "posted_at": "2026-12-22"
-    },
-    {
-      "url": "https://www.gizmodo.jp/tag/iphone/6",
-      "posted_at": "2026-12-22"
-    },
-    {
-      "url": "https://www.lifehacker.jp/article/2612-best-headphones-earphones-2026-5-models",
-      "posted_at": "2026-12-22"
-    },
-    {
-      "url": "https://www.4gamer.net/games/040/G004099/20261220002",
-      "posted_at": "2026-12-22"
-    },
-    {
-      "url": "https://www.4gamer.net/script/ad/click_2023_winter_game.php?url=35",
-      "posted_at": "2026-12-22"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/97726",
-      "posted_at": "2026-12-22"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/aiplus/subtop/news",
-      "posted_at": "2026-12-23"
-    },
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317",
-      "posted_at": "2026-12-23"
-    },
-    {
-      "url": "https://weekly.ascii.jp/elem/000/004/463/4463270",
-      "posted_at": "2026-12-23"
-    },
-    {
-      "url": "http://wapi.gizmodo.jp/redirect.php?rid=79649",
-      "posted_at": "2026-12-23"
-    },
-    {
-      "url": "https://www.gizmodo.jp",
-      "posted_at": "2026-12-23"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/3coins-spiral-hanger-review",
-      "posted_at": "2026-12-23"
-    },
-    {
-      "url": "https://www.4gamer.net/games/068/G106855",
-      "posted_at": "2026-12-23"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/97941",
-      "posted_at": "2026-12-23"
-    },
-    {
-      "url": "https://www.famitsu.com/article/202612/97553",
-      "posted_at": "2026-12-23"
-    },
-    {
       "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206",
       "posted_at": "2026-12-24"
     },
@@ -247,6 +175,42 @@
     {
       "url": "https://www.famitsu.com/schedule/switch/202612?genre=rpg",
       "posted_at": "2026-12-28"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/subtop/news",
+      "posted_at": "2026-12-30"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/enterprise/spv/2612/28/news015.html",
+      "posted_at": "2026-12-30"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429",
+      "posted_at": "2026-12-30"
+    },
+    {
+      "url": "http://wapi.gizmodo.jp/redirect.php?rid=77235",
+      "posted_at": "2026-12-30"
+    },
+    {
+      "url": "https://www.gizmodo.jp/category/product/2277",
+      "posted_at": "2026-12-30"
+    },
+    {
+      "url": "https://www.gizmodo.jp",
+      "posted_at": "2026-12-30"
+    },
+    {
+      "url": "https://www.4gamer.net/games/036/G003691/20261225038",
+      "posted_at": "2026-12-30"
+    },
+    {
+      "url": "https://www.4gamer.net/games/983/G098365/index_movie.html",
+      "posted_at": "2026-12-30"
+    },
+    {
+      "url": "https://www.4gamer.net/games/040/G004099/20261227002",
+      "posted_at": "2026-12-30"
     }
   ]
 }
