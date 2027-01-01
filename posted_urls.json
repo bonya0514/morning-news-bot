@@ -1,38 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://ascii.jp/elem/000/004/463/4463270",
-      "posted_at": "2026-12-25"
-    },
-    {
-      "url": "https://ascii.jp/elem/000/004/463/4463601",
-      "posted_at": "2026-12-25"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/ikko_mindone-2",
-      "posted_at": "2026-12-25"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product",
-      "posted_at": "2026-12-25"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/b3062568-c021-4276-bc8d-6c9189e28246",
-      "posted_at": "2026-12-25"
-    },
-    {
-      "url": "https://www.4gamer.net/games/070/G107003/screenshot.html",
-      "posted_at": "2026-12-25"
-    },
-    {
-      "url": "https://www.4gamer.net/games/999/G999905/20261218059",
-      "posted_at": "2026-12-25"
-    },
-    {
-      "url": "https://www.4gamer.net/games/945/G094534/20261223039/screenshot.html",
-      "posted_at": "2026-12-25"
-    },
-    {
       "url": "https://techtarget.itmedia.co.jp/tt/article/2612/24/2000004350",
       "posted_at": "2026-12-26"
     },
@@ -211,6 +179,42 @@
     {
       "url": "https://www.famitsu.com/article/202612/98475",
       "posted_at": "2026-12-31"
+    },
+    {
+      "url": "https://www.itmedia.co.jp/pcuser/articles/2612/27/news007.html",
+      "posted_at": "2027-01-01"
+    },
+    {
+      "url": "https://weekly.ascii.jp/elem/000/004/465/4465267",
+      "posted_at": "2027-01-01"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/464/4464708",
+      "posted_at": "2027-01-01"
+    },
+    {
+      "url": "http://wapi.gizmodo.jp/redirect.php?rid=85577",
+      "posted_at": "2027-01-01"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-nothing-ear-open-review",
+      "posted_at": "2027-01-01"
+    },
+    {
+      "url": "http://wapi.gizmodo.jp/redirect.php?rid=85578",
+      "posted_at": "2027-01-01"
+    },
+    {
+      "url": "https://www.4gamer.net/games/999/G999901/20261228004/index_2.html",
+      "posted_at": "2027-01-01"
+    },
+    {
+      "url": "https://www.4gamer.net/games/935/G093580/20261228031",
+      "posted_at": "2027-01-01"
+    },
+    {
+      "url": "https://www.4gamer.net/games/048/G104888/20261225027",
+      "posted_at": "2027-01-01"
     }
   ]
 }
