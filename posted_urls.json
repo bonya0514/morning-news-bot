@@ -1,42 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://techtarget.itmedia.co.jp/tt/article/2612/24/2000004350",
-      "posted_at": "2026-12-26"
-    },
-    {
-      "url": "https://techtarget.itmedia.co.jp/tt/article/2612/22/2000004251",
-      "posted_at": "2026-12-26"
-    },
-    {
-      "url": "https://weekly.ascii.jp/elem/000/004/463/4463031",
-      "posted_at": "2026-12-26"
-    },
-    {
-      "url": "https://www.gizmodo.jp/article/2612-lht-cmf-phone-2-pro-review-adq",
-      "posted_at": "2026-12-26"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product/2524",
-      "posted_at": "2026-12-26"
-    },
-    {
-      "url": "https://www.gizmodo.jp/category/product/2334",
-      "posted_at": "2026-12-26"
-    },
-    {
-      "url": "https://www.4gamer.net/games/029/G102919/20261224007/index_2.html",
-      "posted_at": "2026-12-26"
-    },
-    {
-      "url": "https://www.4gamer.net/games/983/G098365/20261225005",
-      "posted_at": "2026-12-26"
-    },
-    {
-      "url": "https://www.4gamer.net/games/918/G091863/20261221019",
-      "posted_at": "2026-12-26"
-    },
-    {
       "url": "https://techtarget.itmedia.co.jp/tt/article/2612/22/2000004251",
       "posted_at": "2026-12-27"
     },
@@ -215,6 +179,34 @@
     {
       "url": "https://www.4gamer.net/games/048/G104888/20261225027",
       "posted_at": "2027-01-01"
+    },
+    {
+      "url": "https://ascii.jp/elem/000/004/465/4465267",
+      "posted_at": "2027-01-02"
+    },
+    {
+      "url": "https://www.gizmodo.jp/article/2612-final-porta-review",
+      "posted_at": "2027-01-02"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-huawei-freebuds-se-5-max-review",
+      "posted_at": "2027-01-02"
+    },
+    {
+      "url": "https://www.lifehacker.jp/article/2612-surface-duo-dual-screen-smartphone",
+      "posted_at": "2027-01-02"
+    },
+    {
+      "url": "https://www.4gamer.net/games/040/G004099/20261227004",
+      "posted_at": "2027-01-02"
+    },
+    {
+      "url": "https://www.4gamer.net/games/521/G052100/20261228033",
+      "posted_at": "2027-01-02"
+    },
+    {
+      "url": "https://www.4gamer.net/games/935/G093580/20261228031/index_2.html",
+      "posted_at": "2027-01-02"
     }
   ]
 }
